@@ -4,12 +4,13 @@
 * Undo function
 * Drag nodes on map
 * Delete specific nodes
+* Change line color with color selector
 
 ***
 
 ## Medium Priority
 * Pencil Mode
-* Allo the selection of nodes 
+* Allow the selection of nodes 
 * Drag selection
 
 ***
