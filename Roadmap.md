@@ -5,6 +5,7 @@
 * Drag nodes on map
 * Delete specific nodes
 * Change line color with color selector
+* Import existing lines
 
 ***
 
